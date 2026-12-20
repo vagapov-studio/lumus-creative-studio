@@ -2,9 +2,9 @@
 
 **Имиджевый сайт дизайн-студии**
 
-[Открыть демо](https://vagapov-studio.netlify.app/portfolio/lumus/site/)
+[Открыть демо](https://vagapovstudio.ru/portfolio/lumus/site/)
 
-[![Имиджевый сайт дизайн-студии](assets/cover.gif)](https://vagapov-studio.netlify.app/portfolio/lumus/site/)
+[![Имиджевый сайт дизайн-студии](assets/cover.gif)](https://vagapovstudio.ru/portfolio/lumus/site/)
 
 ## Задача
 
@@ -30,7 +30,7 @@ HTML, CSS, JavaScript и Canvas API. Движение поддерживает �
 
 ## Связаться
 
-[Обсудить проект в Telegram](https://t.me/vagapov_studio) · [Написать на почту](mailto:vagapov.studio.pro@gmail.com) · [Сайт студии](https://vagapov-studio.netlify.app/)
+[Обсудить проект в Telegram](https://t.me/vagapov_studio) · [Написать на почту](mailto:vagapov.studio.pro@gmail.com) · [Сайт студии](https://vagapovstudio.ru/)
 
 ---
 
